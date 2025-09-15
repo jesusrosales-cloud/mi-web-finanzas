@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inicio - Mi Web de Mentalidad y Finanzas</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>Mi Web de Mentalidad, Ahorro e Inversión</h1>
+    <nav>
+      <a href="index.html">Inicio</a>
+      <a href="sobre-mi.html">Sobre mí</a>
+      <a href="blog.html">Blog</a>
+      <a href="contacto.html">Contacto</a>
+    </nav>
+  </header>
+
+  <section class="carrusel">
+    <div class="slide fade"><img src="https://source.unsplash.com/1600x600/?finance" alt="Finanzas"></div>
+    <div class="slide fade"><img src="https://source.unsplash.com/1600x600/?money" alt="Ahorro"></div>
+    <div class="slide fade"><img src="https://source.unsplash.com/1600x600/?mindset" alt="Mentalidad"></div>
+  </section>
+
+  <main>
+    <h2>Bienvenido</h2>
+    <p>Consejos sobre mentalidad, ahorro e inversión para mejorar tus finanzas personales.</p>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Mi Web de Mentalidad y Finanzas</p>
+  </footer>
+
+  <script>
+    let slideIndex = 0;
+    showSlides();
+
+    function showSlides() {
+      let slides = document.getElementsByClassName("slide");
+      for (let i = 0; i < slides.length; i++) {
+        slides[i].style.display = "none";
+      }
+      slideIndex++;
+      if (slideIndex > slides.length) {slideIndex = 1}
+      slides[slideIndex-1].style.display = "block";
+      setTimeout(showSlides, 3000);
+    }
+  </script>
+</body>
+</html>
